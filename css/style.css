@@ -1,0 +1,120 @@
+/* Custom styles for Bootstrap template to add color and improve accessibility */
+
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --success-color: #28a745;
+  --info-color: #17a2b8;
+  --warning-color: #ffc107;
+  --danger-color: #dc3545;
+  --light-color: #f8f9fa;
+  --dark-color: #343a40;
+}
+
+/* Hero section */
+#hero {
+  background: linear-gradient(135deg, var(--primary-color), var(--info-color));
+  color: white;
+}
+
+/* Button in hero section for better contrast */
+#hero .btn {
+  background-color: white;
+  color: var(--primary-color);
+  border: 2px solid white;
+}
+
+#hero .btn:hover {
+  background-color: var(--primary-color);
+  color: white;
+  border-color: white;
+}
+
+/* Services section */
+#services {
+  background-color: var(--light-color);
+}
+
+/* Portfolio section */
+#portfolio {
+  background-color: white;
+}
+
+/* Team section */
+#team {
+  background-color: #e9ecef;
+}
+
+/* Testimonials section */
+#testimonials {
+  background-color: var(--secondary-color);
+  color: white;
+}
+
+/* About section */
+#about {
+  background-color: #d4edda;
+}
+
+/* Contact section */
+#contact {
+  background-color: white;
+}
+
+/* Newsletter section */
+#newsletter {
+  background-color: var(--dark-color);
+  color: white;
+}
+
+/* Footer */
+footer {
+  background-color: var(--dark-color);
+  color: white;
+}
+
+/* Ensure good contrast for accessibility */
+#hero h1, #hero p {
+  color: white;
+}
+
+#testimonials blockquote {
+  color: white;
+}
+
+#newsletter h2, #newsletter label {
+  color: white;
+}
+
+/* Button styles for better visibility */
+.btn-primary {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #004085;
+}
+
+/* Card styles */
+.card {
+  border: 1px solid #dee2e6;
+  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+}
+
+.card:hover {
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar brand */
+.navbar-brand {
+  font-weight: bold;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  #hero {
+    padding: 2rem 0;
+  }
+}

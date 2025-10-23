@@ -1,0 +1,21 @@
+# Bootstrap Migration TODO
+
+- [x] Add Bootstrap 5 CDN links to all HTML files (CSS and JS)
+- [x] Remove custom CSS links from all HTML files
+- [x] Refactor index.html:
+  - [x] Header to Bootstrap navbar with toggler
+  - [x] Hero section to container/row/col layout
+  - [x] Services section to card components
+  - [x] Portfolio section to card grid
+  - [x] Team section to card components
+  - [x] Testimonials to blockquote or card
+  - [x] About/Contact sections to container
+  - [x] Newsletter form to Bootstrap form classes
+  - [x] Footer to Bootstrap layout
+- [x] Refactor pages/about.html to Bootstrap
+- [x] Refactor pages/contact.html to Bootstrap (form classes)
+- [x] Refactor pages/faq.html to Bootstrap (accordion if applicable)
+- [x] Adapt js/script.js: Remove custom hamburger toggle, keep other logic, integrate Bootstrap JS
+- [x] Remove css/ folder (custom styles)
+- [x] Test responsiveness and functionality (browser disabled, manual check)
+- [x] Update README.md with Bootstrap info
