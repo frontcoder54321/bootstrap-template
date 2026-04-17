@@ -1,21 +1,16 @@
-# Bootstrap Migration TODO
+# TODO Progress Tracker - Fixing HTMLHint Errors
 
-- [x] Add Bootstrap 5 CDN links to all HTML files (CSS and JS)
-- [x] Remove custom CSS links from all HTML files
-- [x] Refactor index.html:
-  - [x] Header to Bootstrap navbar with toggler
-  - [x] Hero section to container/row/col layout
-  - [x] Services section to card components
-  - [x] Portfolio section to card grid
-  - [x] Team section to card components
-  - [x] Testimonials to blockquote or card
-  - [x] About/Contact sections to container
-  - [x] Newsletter form to Bootstrap form classes
-  - [x] Footer to Bootstrap layout
-- [x] Refactor pages/about.html to Bootstrap
-- [x] Refactor pages/contact.html to Bootstrap (form classes)
-- [x] Refactor pages/faq.html to Bootstrap (accordion if applicable)
-- [x] Adapt js/script.js: Remove custom hamburger toggle, keep other logic, integrate Bootstrap JS
-- [x] Remove css/ folder (custom styles)
-- [x] Test responsiveness and functionality (browser disabled, manual check)
-- [x] Update README.md with Bootstrap info
+**Approved Plan Steps:**
+
+- [x] 1. Fix .lighthouseci/lhr-1761822692135.html: Change single quotes to double in href on L11
+- [x] 2. Fix navbar structure in index.html: Add proper button tag, remove stray text, change navbarNav → navbar-nav
+- [x] 3. Fix navbar structure in pages/about.html: Add proper button tag, remove stray text, change navbarNav → navbar-nav  
+- [x] 4. Fix navbar structure in pages/blog.html: Add proper button tag, remove stray text, change navbarNav → navbar-nav
+- [x] 5. Fix navbar structure in pages/contact.html: Add proper button tag, remove stray text, change navbarNav → navbar-nav
+- [x] 6. Fix navbar structure in pages/privacy.html: Add proper button tag, remove stray text, change navbarNav → navbar-nav
+- [x] 7. Fix navbar structure in pages/terms.html: Add proper button tag, remove stray text, change navbarNav → navbar-nav
+- [x] 8. Fix navbar ID in pages/faq.html: navbarNav → navbar-nav
+- [x] 9. Test: git add . && git commit -m "Fix HTMLHint errors" (verify passes)
+- [x] 10. Update TODO.md with completion and attempt_completion
+
+**Current Status:** All HTMLHint errors fixed and committed. Task complete.

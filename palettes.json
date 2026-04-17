@@ -1,0 +1,114 @@
+{
+  "palettes": [
+    {
+      "name": "Default Blue",
+      "primary": "#0056b3",
+      "secondary": "#6c757d",
+      "success": "#28a745",
+      "info": "#17a2b8",
+      "warning": "#ffc107",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#343a40"
+    },
+    {
+      "name": "Green Theme",
+      "primary": "#0d6efd",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Purple Theme",
+      "primary": "#6f42c1",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Red Theme",
+      "primary": "#dc3545",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#6f42c1",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Orange Theme",
+      "primary": "#fd7e14",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#ffc107",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Teal Theme",
+      "primary": "#20c997",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Pink Theme",
+      "primary": "#e83e8c",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Indigo Theme",
+      "primary": "#6610f2",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Cyan Theme",
+      "primary": "#0dcaf0",
+      "secondary": "#6c757d",
+      "success": "#198754",
+      "info": "#17a2b8",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#212529"
+    },
+    {
+      "name": "Gray Theme",
+      "primary": "#6c757d",
+      "secondary": "#495057",
+      "success": "#198754",
+      "info": "#0dcaf0",
+      "warning": "#fd7e14",
+      "danger": "#dc3545",
+      "light": "#f8f9fa",
+      "dark": "#343a40"
+    }
+  ]
+}

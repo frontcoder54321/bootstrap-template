@@ -3,17 +3,39 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="A comprehensive HTML template for business websites.">
-    <meta name="keywords" content="HTML, CSS, JavaScript, Business, Template">
+    <meta name="description" content="Professional business website template with services, portfolio, team, and contact sections. Build your online presence with our responsive HTML template.">
+    <meta name="keywords" content="business website, HTML template, responsive design, portfolio, services, team">
     <meta name="author" content="Your Company Name">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Comprehensive HTML Template">
-    <meta property="og:description" content="A comprehensive HTML template for business websites.">
+    <meta property="og:title" content="Professional Business Website Template">
+    <meta property="og:description" content="Professional business website template with services, portfolio, team, and contact sections. Build your online presence with our responsive HTML template.">
     <meta property="og:type" content="website">
     <link rel="canonical" href="https://example.com/">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
-    <title>Comprehensive HTML Template</title>
+    <link rel="preconnect" href="https://cdn.jsdelivr.net">
+    <title>Professional Business Website Template | Your Company Name</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+    /* Critical CSS for hero section */
+    #hero {
+      padding: 3rem 0;
+    }
+    #hero .btn {
+      background-color: white;
+      color: #007bff;
+      border: 2px solid white;
+    }
+    #hero .btn:hover {
+      background-color: #007bff;
+      color: white;
+      border-color: white;
+    }
+    /* Font smoothing */
+    body {
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    </style>
     <link rel="stylesheet" href="css/style.css">
     <script type="application/ld+json">
     {
@@ -36,34 +58,36 @@
     </script>
 </head>
 <body>
-    <nav class="navbar navbar-expand-lg navbar-light bg-light">
-        <div class="container-fluid">
-            <a class="navbar-brand" href="#">Welcome to My Website</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarNav">
-                <ul class="navbar-nav">
-                    <li class="nav-item">
-                        <a class="nav-link active" aria-current="page" href="index.html">Home</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/about.html">About</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/contact.html">Contact</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/blog.html">Blog</a>
-                    </li>
-                    <li class="nav-item">
-                        <a class="nav-link" href="pages/faq.html">FAQ</a>
-                    </li>
-                </ul>
+    <header role="banner">
+        <a class="visually-hidden-focusable" href="#main-content">Skip to content</a>
+        <nav class="navbar navbar-expand-lg navbar-light bg-light" role="navigation" aria-label="Main navigation">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#" role="link" aria-disabled="true">Welcome to My Website</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-nav" aria-controls="navbar-nav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse navbar-nav" id="navbar-nav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/about.html">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/contact.html">Contact</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/faq.html">FAQ</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
-        </div>
-    </nav>
-    <a class="visually-hidden-focusable" href="#main-content">Skip to content</a>
+        </nav>
+    </header>
     <main id="main-content">
         <section id="hero" class="bg-light py-5">
             <div class="container">
@@ -187,20 +211,20 @@
                 </div>
             </div>
         </section>
-        <section id="testimonials" class="py-5">
+        <section id="testimonials" class="py-5 bg-dark text-light">
             <div class="container">
                 <h2 class="text-center mb-4">What Our Clients Say</h2>
                 <div class="row">
                     <div class="col-md-6">
                         <blockquote class="blockquote">
                             <p>"Great service!"</p>
-                            <footer class="blockquote-footer">Client 1</footer>
+                            <footer class="blockquote-footer text-light">Client 1</footer>
                         </blockquote>
                     </div>
                     <div class="col-md-6">
                         <blockquote class="blockquote">
                             <p>"Highly recommend."</p>
-                            <footer class="blockquote-footer">Client 2</footer>
+                            <footer class="blockquote-footer text-light">Client 2</footer>
                         </blockquote>
                     </div>
                 </div>
@@ -214,16 +238,36 @@
         </section>
         <section id="contact" class="py-5">
             <div class="container">
-                <h2 class="text-center mb-4">Contact Section</h2>
-                <p>Get in touch with us.</p>
+                <h2 class="text-center mb-4">Contact Us</h2>
+                <p>Get in touch with our team. Contact us for inquiries, support, or to discuss your business needs. We're here to help you succeed.</p>
+            <form id="contact-form" class="row g-3" novalidate>
+                    <div class="col-md-6">
+                        <label for="contact-name" class="form-label">Name:</label>
+                        <input type="text" class="form-control" id="contact-name" name="name" required aria-describedby="contact-name-help">
+                        <div id="contact-name-help" class="form-text text-danger d-none">Please enter your name.</div>
+                    </div>
+                    <div class="col-md-6">
+                        <label for="contact-email" class="form-label">Email:</label>
+                        <input type="email" class="form-control" id="contact-email" name="email" required aria-describedby="contact-email-help" autocomplete="off">
+                        <div id="contact-email-help" class="form-text text-danger d-none">Please enter a valid email address.</div>
+                    </div>
+                    <div class="col-12">
+                        <label for="contact-message" class="form-label">Message:</label>
+                        <textarea class="form-control" id="contact-message" name="message" rows="5" required aria-describedby="contact-message-help"></textarea>
+                        <div id="contact-message-help" class="form-text text-danger d-none">Please enter a message.</div>
+                    </div>
+                    <div class="col-12">
+                        <button type="submit" class="btn btn-primary">Send</button>
+                    </div>
+                </form>
             </div>
         </section>
-        <section id="newsletter" class="py-5 bg-light">
+        <section id="newsletter" class="py-5 bg-dark text-light">
             <div class="container">
                 <h2 class="text-center mb-4">Subscribe to Our Newsletter</h2>
                 <form id="newsletter-form" class="row g-3 justify-content-center">
                     <div class="col-md-6">
-                        <label for="email" class="form-label">Email Address:</label>
+                        <label for="email" class="form-label text-light">Email Address:</label>
                         <input type="email" class="form-control" id="email" name="email" required aria-describedby="email-help" autocomplete="off">
                         <div id="email-help" class="form-text text-danger d-none">Please enter a valid email address.</div>
                     </div>
@@ -241,9 +285,9 @@
                     <p>&copy; 2023 My Website. All rights reserved.</p>
                 </div>
                 <div class="col-md-6 text-end">
-                    <a href="#" class="text-light me-3" aria-label="Facebook">Facebook</a>
-                    <a href="#" class="text-light me-3" aria-label="Twitter">Twitter</a>
-                    <a href="#" class="text-light" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="javascript:void(0)" role="link" aria-disabled="true" class="text-light me-3" aria-label="Facebook">Facebook</a>
+                    <a href="javascript:void(0)" role="link" aria-disabled="true" class="text-light me-3" aria-label="Twitter">Twitter</a>
+                    <a href="javascript:void(0)" role="link" aria-disabled="true" class="text-light" aria-label="LinkedIn">LinkedIn</a>
                 </div>
             </div>
         </div>

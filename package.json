@@ -1,0 +1,37 @@
+{
+  "name": "bootstrap-template",
+  "version": "1.0.0",
+  "description": "A responsive Bootstrap-based business template",
+  "main": "index.html",
+  "scripts": {
+    "lint": "eslint js/*.js && stylelint css/*.css && htmlhint pages/*.html index.html",
+    "lint:fix": "eslint js/*.js --fix && stylelint css/*.css --fix && prettier --write .",
+    "format": "prettier --write .",
+    "ci": "npm run lint",
+    "prepare": "husky install"
+  },
+  "devDependencies": {
+    "@lhci/cli": "^0.13.0",
+    "eslint": "^8.57.1",
+    "htmlhint": "^1.1.4",
+    "husky": "^9.0.11",
+    "lint-staged": "^15.2.2",
+    "prettier": "^3.2.5",
+    "stylelint": "^16.2.1",
+    "stylelint-config-standard": "^36.0.0"
+  },
+  "lint-staged": {
+    "*.js": [
+      "eslint --fix",
+      "prettier --write"
+    ],
+    "*.css": [
+      "stylelint --fix",
+      "prettier --write"
+    ],
+    "*.html": [
+      "htmlhint",
+      "prettier --write"
+    ]
+  }
+}

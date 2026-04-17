@@ -1,38 +1,39 @@
 /* Custom styles for Bootstrap template to add color and improve accessibility */
 
 :root {
-  --primary-color: #007bff;
-  --secondary-color: #6c757d;
-  --success-color: #28a745;
-  --info-color: #17a2b8;
-  --warning-color: #ffc107;
-  --danger-color: #dc3545;
-  --light-color: #f8f9fa;
-  --dark-color: #343a40;
+  --bs-primary: #0dcaf0;
+  --bs-secondary: #6c757d;
+  --bs-success: #198754;
+  --bs-info: #17a2b8;
+  --bs-warning: #fd7e14;
+  --bs-danger: #dc3545;
+  --bs-light: #f8f9fa;
+  --bs-dark: #212529;
+  --bs-white: #ffffff;
 }
 
 /* Hero section */
 #hero {
-  background: linear-gradient(135deg, var(--primary-color), var(--info-color));
+  background: linear-gradient(135deg, var(--bs-primary), var(--bs-info));
   color: white;
 }
 
 /* Button in hero section for better contrast */
 #hero .btn {
   background-color: white;
-  color: var(--primary-color);
+  color: var(--bs-primary);
   border: 2px solid white;
 }
 
 #hero .btn:hover {
-  background-color: var(--primary-color);
+  background-color: var(--bs-primary);
   color: white;
   border-color: white;
 }
 
 /* Services section */
 #services {
-  background-color: var(--light-color);
+  background-color: var(--bs-light);
 }
 
 /* Portfolio section */
@@ -47,7 +48,7 @@
 
 /* Testimonials section */
 #testimonials {
-  background-color: var(--secondary-color);
+  background-color: #000000;
   color: white;
 }
 
@@ -63,13 +64,13 @@
 
 /* Newsletter section */
 #newsletter {
-  background-color: var(--dark-color);
+  background-color: #000000;
   color: white;
 }
 
 /* Footer */
 footer {
-  background-color: var(--dark-color);
+  background-color: var(--bs-dark);
   color: white;
 }
 
@@ -88,28 +89,78 @@ footer {
 
 /* Button styles for better visibility */
 .btn-primary {
-  background-color: var(--primary-color);
-  border-color: var(--primary-color);
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: var(--bs-white) !important;
 }
 
 .btn-primary:hover {
-  background-color: #0056b3;
-  border-color: #004085;
+  background-color: var(--bs-primary) !important;
+  border-color: var(--bs-primary) !important;
+  color: var(--bs-white) !important;
 }
 
 /* Card styles */
 .card {
   border: 1px solid #dee2e6;
-  box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+  box-shadow: 0 0.125rem 0.25rem rgb(0 0 0 / 7.5%);
 }
 
 .card:hover {
-  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  box-shadow: 0 0.5rem 1rem rgb(0 0 0 / 15%);
 }
 
 /* Navbar brand */
 .navbar-brand {
   font-weight: bold;
+}
+
+/* Focus styles for accessibility - ensure visible outlines on dark and light backgrounds */
+a:focus {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+button:focus {
+  outline: 2px solid #000;
+  outline-offset: 2px;
+}
+
+/* Enhanced focus styles for bright backgrounds like #hero */
+#hero a:focus,
+#hero button:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Improved focus outlines for dark backgrounds like footer and newsletter */
+footer a:focus,
+footer button:focus,
+#newsletter a:focus,
+#newsletter button:focus {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+/* Accessibility: Respect user preferences for reduced motion and contrast */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-contrast: high) {
+  /* High contrast adjustments */
+  a:focus,
+  button:focus {
+    outline: 3px solid currentColor;
+    outline-offset: 2px;
+  }
 }
 
 /* Responsive adjustments */
