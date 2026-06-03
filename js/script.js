@@ -7,6 +7,15 @@ function showMessage(message) {
 
 document.addEventListener("DOMContentLoaded", function() {
   try {
+    // Add js-enabled class to body for CSS animations
+    document.body.classList.add("js-enabled");
+
+    // Adjust hero video playback speed
+    const heroVideo = document.getElementById("hero-video");
+    if (heroVideo) {
+      heroVideo.playbackRate = 0.1;
+    }
+
     // Cookie Consent - Bootstrap toast handles visibility
     const cookieConsent = document.getElementById("cookie-consent");
     const acceptBtn = document.querySelector("#cookie-consent .btn-close");
@@ -21,8 +30,6 @@ document.addEventListener("DOMContentLoaded", function() {
         showMessage("Cookies accepted. Thanks for helping us improve your experience!");
       });
     }
-
-    // Hamburger menu toggle removed as Bootstrap navbar handles it
 
     // Smooth Scrolling for Anchor Navigation Links
     const navLinks = document.querySelectorAll("nav .nav-link");
@@ -88,7 +95,6 @@ document.addEventListener("DOMContentLoaded", function() {
     }
 
     // Newsletter Form Submission
-    // Note: For production, implement server-side validation and sanitization to prevent XSS attacks.
     const newsletterForm = document.getElementById("newsletter-form");
     if (newsletterForm) {
       newsletterForm.addEventListener("submit", function(e) {
@@ -115,8 +121,6 @@ document.addEventListener("DOMContentLoaded", function() {
             emailInput.setAttribute("aria-invalid", "true");
             emailInput.focus();
           }
-        } else {
-          showMessage("Newsletter form not found.");
         }
       });
     }
@@ -208,7 +212,7 @@ document.addEventListener("DOMContentLoaded", function() {
         entries.forEach(entry => {
           try {
             if (entry.isIntersecting) {
-              entry.target.classList.add("animate");
+              entry.target.classList.add("visible");
               observer.unobserve(entry.target);
             }
           } catch (e) {
@@ -218,9 +222,12 @@ document.addEventListener("DOMContentLoaded", function() {
       },
       { threshold: 0.12 }
     );
-    document.querySelectorAll("section").forEach(el => observer.observe(el));
-
-    // FAQ Accordion removed as Bootstrap accordion handles it
+    
+    // Add animate class and observe
+    document.querySelectorAll("section, .card").forEach(el => {
+      el.classList.add("animate");
+      observer.observe(el);
+    });
 
     console.log("DOM fully loaded and parsed");
   } catch (error) {

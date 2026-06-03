@@ -3,71 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Professional business website template with services, portfolio, team, and contact sections. Build your online presence with our responsive HTML template.">
-    <meta name="keywords" content="business website, HTML template, responsive design, portfolio, services, team">
-    <meta name="author" content="Your Company Name">
+    <meta name="description" content="Nexus Consulting Group - Strategic solutions, financial advisory, and digital transformation for modern businesses.">
+    <meta name="keywords" content="business consulting, strategy, financial advisory, digital transformation">
+    <meta name="author" content="Nexus Consulting Group">
     <meta name="robots" content="index, follow">
-    <meta property="og:title" content="Professional Business Website Template">
-    <meta property="og:description" content="Professional business website template with services, portfolio, team, and contact sections. Build your online presence with our responsive HTML template.">
+    <meta property="og:title" content="Nexus Consulting Group | Strategic Solutions">
+    <meta property="og:description" content="Strategic solutions, financial advisory, and digital transformation for modern businesses.">
     <meta property="og:type" content="website">
     <link rel="canonical" href="https://example.com/">
     <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
     <link rel="preconnect" href="https://cdn.jsdelivr.net">
-    <title>Professional Business Website Template | Your Company Name</title>
+    <title>Nexus Consulting Group | Strategic Solutions</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    <style>
-    /* Critical CSS for hero section */
-    #hero {
-      padding: 3rem 0;
-    }
-    #hero .btn {
-      background-color: white;
-      color: #007bff;
-      border: 2px solid white;
-    }
-    #hero .btn:hover {
-      background-color: #007bff;
-      color: white;
-      border-color: white;
-    }
-    /* Font smoothing */
-    body {
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-    </style>
     <link rel="stylesheet" href="css/style.css">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
       "@type": "LocalBusiness",
-      "name": "Your Company Name",
+      "name": "Nexus Consulting Group",
       "url": "https://example.com",
-      "sameAs": ["https://facebook.com/yourcompany", "https://twitter.com/yourcompany"],
       "address": {
         "@type": "PostalAddress",
-        "streetAddress": "123 Main St",
-        "addressLocality": "Anytown",
+        "streetAddress": "123 Innovation Drive",
+        "addressLocality": "San Francisco",
         "addressRegion": "CA",
-        "postalCode": "12345",
+        "postalCode": "94105",
         "addressCountry": "US"
       },
-      "telephone": "+1-555-123-4567",
-      "email": "info@yourcompany.com"
+      "telephone": "+1-800-555-0199",
+      "email": "contact@nexusconsulting.example.com"
     }
     </script>
 </head>
 <body>
     <header role="banner">
         <a class="visually-hidden-focusable" href="#main-content">Skip to content</a>
-        <nav class="navbar navbar-expand-lg navbar-light bg-light" role="navigation" aria-label="Main navigation">
-            <div class="container-fluid">
-                <a class="navbar-brand" href="#" role="link" aria-disabled="true">Welcome to My Website</a>
+        <nav class="navbar navbar-expand-lg navbar-light fixed-top" role="navigation" aria-label="Main navigation">
+            <div class="container">
+                <a class="navbar-brand" href="#" role="link" aria-disabled="true">Nexus Consulting Group</a>
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar-nav" aria-controls="navbar-nav" aria-expanded="false" aria-label="Toggle navigation">
                     <span class="navbar-toggler-icon"></span>
                 </button>
-                <div class="collapse navbar-collapse navbar-nav" id="navbar-nav">
-                    <ul class="navbar-nav">
+                <div class="collapse navbar-collapse" id="navbar-nav">
+                    <ul class="navbar-nav ms-auto">
                         <li class="nav-item">
                             <a class="nav-link active" aria-current="page" href="index.html">Home</a>
                         </li>
@@ -75,236 +53,287 @@
                             <a class="nav-link" href="pages/about.html">About</a>
                         </li>
                         <li class="nav-item">
+                            <a class="nav-link" href="#services">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="pages/blog.html">Insights</a>
+                        </li>
+                        <li class="nav-item">
                             <a class="nav-link" href="pages/contact.html">Contact</a>
                         </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="pages/blog.html">Blog</a>
-                        </li>
-                        <li class="nav-item">
-                            <a class="nav-link" href="pages/faq.html">FAQ</a>
+                        <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+                            <a class="btn btn-primary btn-sm px-3 py-2" href="pages/contact.html">Get Started</a>
                         </li>
                     </ul>
                 </div>
             </div>
         </nav>
     </header>
-    <main id="main-content">
-        <section id="hero" class="bg-light py-5">
-            <div class="container">
+    <main id="main-content" style="margin-top: 56px;">
+        <section id="hero" class="py-5 py-md-5">
+            <div class="container py-5">
                 <div class="row align-items-center">
-                    <div class="col-md-6">
-                        <img src="images/hero.svg" alt="Illustrative image of a business professional welcoming visitors to the company website" class="img-fluid" loading="lazy" decoding="async">
-                    </div>
-                    <div class="col-md-6">
-                        <h1>Welcome to Our Business</h1>
-                        <p>Your success is our priority.</p>
-                        <a href="pages/contact.html" class="btn btn-primary">Contact Us</a>
-                    </div>
-                </div>
-            </div>
-        </section>
-        <section id="home" class="py-5">
-            <div class="container">
-                <h2>Home Section</h2>
-                <p>This is the home section of the website.</p>
-            </div>
-        </section>
-        <section id="services" class="py-5 bg-light">
-            <div class="container">
-                <h2 class="text-center mb-4">Our Services</h2>
-                <div class="row">
-                    <div class="col-md-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h3 class="card-title">Service 1</h3>
-                                <p class="card-text">Description of service 1.</p>
-                            </div>
+                    <div class="col-lg-6 mb-5 mb-lg-0 pe-lg-5">
+                        <h1 class="display-4 fw-bold mb-4">Empowering your business for the future.</h1>
+                        <p class="lead mb-5 opacity-75">We provide strategic insights, financial advisory, and digital transformation solutions to help modern enterprises thrive in a rapidly changing world.</p>
+                        <div class="d-grid d-sm-flex gap-3">
+                            <a href="pages/contact.html" class="btn btn-primary btn-lg px-4">Schedule a Consultation</a>
+                            <a href="#services" class="btn btn-outline-light btn-lg px-4">Explore Our Services</a>
                         </div>
                     </div>
-                    <div class="col-md-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h3 class="card-title">Service 2</h3>
-                                <p class="card-text">Description of service 2.</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-4">
-                        <div class="card h-100">
-                            <div class="card-body">
-                                <h3 class="card-title">Service 3</h3>
-                                <p class="card-text">Description of service 3.</p>
-                            </div>
+                    <div class="col-lg-6">
+                        <div class="hero-visual-wrapper">
+                            <img id="hero-image" class="img-fluid w-100" src="images/gemini-svg.svg" style="object-fit: cover; aspect-ratio: 16/9;" alt="Abstract consulting-themed hero illustration" loading="eager" decoding="async">
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section id="portfolio" class="py-5">
-            <div class="container">
-                <h2 class="text-center mb-4">Our Portfolio</h2>
-                <div class="row">
+        
+        <section id="services" class="py-5">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <span class="text-uppercase fw-bold text-success tracking-wide small">Our Expertise</span>
+                    <h2 class="display-6 mt-2">Comprehensive Solutions</h2>
+                    <p class="text-muted mx-auto" style="max-width: 600px;">Tailored strategies designed to accelerate growth, optimize operations, and maximize your competitive advantage.</p>
+                </div>
+                <div class="row g-4">
                     <div class="col-md-4">
-                        <div class="card h-100">
-                            <img src="images/portfolio1.svg" class="card-img-top" alt="Project 1" loading="lazy" decoding="async">
+                        <div class="card h-100 p-3">
                             <div class="card-body">
-                                <h3 class="card-title">Project Title 1</h3>
-                                <p class="card-text">Brief description of the project.</p>
+                                <div class="mb-3 text-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-briefcase" viewBox="0 0 16 16"><path d="M6.5 1A1.5 1.5 0 0 0 5 2.5V3H1.5A1.5 1.5 0 0 0 0 4.5v8A1.5 1.5 0 0 0 1.5 14h13a1.5 1.5 0 0 0 1.5-1.5v-8A1.5 1.5 0 0 0 14.5 3H11v-.5A1.5 1.5 0 0 0 9.5 1h-3zm0 1h3a.5.5 0 0 1 .5.5V3H6v-.5a.5.5 0 0 1 .5-.5zm1.886 6.914L15 7.151V12.5a.5.5 0 0 1-.5.5h-13a.5.5 0 0 1-.5-.5V7.15l6.614 1.764a1.5 1.5 0 0 0 .772 0zM1.5 4h13a.5.5 0 0 1 .5.5v1.616L8.129 7.948a.5.5 0 0 1-.258 0L1 6.116V4.5a.5.5 0 0 1 .5-.5z"/></svg>
+                                </div>
+                                <h3 class="card-title h5">Strategy Consulting</h3>
+                                <p class="card-text text-muted">We help you navigate complex market dynamics, define clear objectives, and build actionable roadmaps for sustainable growth.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="card h-100">
-                            <img src="images/portfolio2.svg" class="card-img-top" alt="Project 2" loading="lazy" decoding="async">
+                        <div class="card h-100 p-3">
                             <div class="card-body">
-                                <h3 class="card-title">Project Title 2</h3>
-                                <p class="card-text">Brief description of the project.</p>
+                                <div class="mb-3 text-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-graph-up" viewBox="0 0 16 16"><path fill-rule="evenodd" d="M0 0h1v15h15v1H0V0Zm14.817 3.113a.5.5 0 0 1 .07.704l-4.5 5.5a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61 4.15-5.073a.5.5 0 0 1 .704-.07Z"/></svg>
+                                </div>
+                                <h3 class="card-title h5">Financial Advisory</h3>
+                                <p class="card-text text-muted">Expert guidance on mergers, acquisitions, capital allocation, and risk management to secure your financial future.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="card h-100">
-                            <img src="images/portfolio3.svg" class="card-img-top" alt="Project 3" loading="lazy" decoding="async">
+                        <div class="card h-100 p-3">
                             <div class="card-body">
-                                <h3 class="card-title">Project Title 3</h3>
-                                <p class="card-text">Brief description of the project.</p>
+                                <div class="mb-3 text-primary">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" class="bi bi-cpu" viewBox="0 0 16 16"><path d="M5 0h6a2 2 0 0 1 2 2v1h1a1 1 0 0 1 1 1v2h-1v1h1a1 1 0 0 1 1 1v2h-1v1h1a1 1 0 0 1 1 1v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-1H2a1 1 0 0 1-1-1v-2h1v-1H2a1 1 0 0 1-1-1V8h1V7H2a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h1V2a2 2 0 0 1 2-2zM4 2a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V2zm0 10.5A1.5 1.5 0 0 1 5.5 11h5a1.5 1.5 0 0 1 1.5 1.5v1a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 4 13.5v-1zM5.5 12a.5.5 0 0 0-.5.5v1a.5.5 0 0 0 .5.5h5a.5.5 0 0 0 .5-.5v-1a.5.5 0 0 0-.5-.5h-5z"/></svg>
+                                </div>
+                                <h3 class="card-title h5">Digital Transformation</h3>
+                                <p class="card-text text-muted">Modernize your legacy systems and integrate cutting-edge technologies to streamline operations and enhance customer experience.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section id="team" class="py-5 bg-light">
-            <div class="container">
-                <h2 class="text-center mb-4">Meet Our Team</h2>
-                <div class="row">
+
+        <section id="portfolio" class="py-5 bg-light">
+            <div class="container py-4">
+                <div class="d-flex justify-content-between align-items-end mb-5">
+                    <div>
+                        <span class="text-uppercase fw-bold text-success tracking-wide small">Proven Results</span>
+                        <h2 class="display-6 mt-2 mb-0">Case Studies</h2>
+                    </div>
+                    <a href="pages/blog.html" class="btn btn-outline-primary d-none d-md-inline-flex">View All Work</a>
+                </div>
+                <div class="row g-4">
                     <div class="col-md-4">
-                        <div class="card h-100 text-center">
-                            <img src="images/team-member1.svg" class="card-img-top mx-auto mt-3" alt="John Doe" style="width: 100px;" loading="lazy" decoding="async">
-                            <div class="card-body">
-                                <h3 class="card-title">John Doe</h3>
-                                <p class="card-text">CEO &amp; Founder</p>
-                                <p>Experienced leader with 10+ years in the industry.</p>
+                        <div class="card h-100 border-0">
+                            <img src="images/case-study-1.png" class="card-img-top" alt="Minimalist dashboard UI design" loading="lazy" decoding="async">
+                            <div class="card-body p-4">
+                                <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Technology</span>
+                                <h3 class="card-title h5">Global Fintech Revamp</h3>
+                                <p class="card-text text-muted small">Redesigned the core transaction platform, increasing user retention by 42% and processing speed by 3x.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="card h-100 text-center">
-                            <img src="images/team-member2.svg" class="card-img-top mx-auto mt-3" alt="Jane Smith" style="width: 100px;" loading="lazy" decoding="async">
-                            <div class="card-body">
-                                <h3 class="card-title">Jane Smith</h3>
-                                <p class="card-text">Marketing Director</p>
-                                <p>Creative strategist focused on brand growth.</p>
+                        <div class="card h-100 border-0">
+                            <img src="images/case-study-2.png" class="card-img-top" alt="Professionals discussing strategy" loading="lazy" decoding="async">
+                            <div class="card-body p-4">
+                                <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Logistics</span>
+                                <h3 class="card-title h5">Supply Chain Optimization</h3>
+                                <p class="card-text text-muted small">Implemented AI-driven forecasting models that reduced operational costs by $12M annually.</p>
                             </div>
                         </div>
                     </div>
                     <div class="col-md-4">
-                        <div class="card h-100 text-center">
-                            <img src="images/team-member3.svg" class="card-img-top mx-auto mt-3" alt="Bob Johnson" style="width: 100px;" loading="lazy" decoding="async">
-                            <div class="card-body">
-                                <h3 class="card-title">Bob Johnson</h3>
-                                <p class="card-text">Lead Developer</p>
-                                <p>Full-stack developer passionate about clean code.</p>
+                        <div class="card h-100 border-0">
+                            <img src="images/case-study-3.png" class="card-img-top" alt="Modern corporate architecture" loading="lazy" decoding="async">
+                            <div class="card-body p-4">
+                                <span class="badge bg-primary bg-opacity-10 text-primary mb-2">Real Estate</span>
+                                <h3 class="card-title h5">Enterprise Restructuring</h3>
+                                <p class="card-text text-muted small">Guided a massive corporate restructuring post-merger to unify teams and consolidate assets efficiently.</p>
                             </div>
                         </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section id="testimonials" class="py-5 bg-dark text-light">
-            <div class="container">
-                <h2 class="text-center mb-4">What Our Clients Say</h2>
-                <div class="row">
-                    <div class="col-md-6">
-                        <blockquote class="blockquote">
-                            <p>"Great service!"</p>
-                            <footer class="blockquote-footer text-light">Client 1</footer>
-                        </blockquote>
+
+        <section id="team" class="py-5">
+            <div class="container py-4">
+                <div class="text-center mb-5">
+                    <h2 class="display-6">Meet Our Leadership</h2>
+                    <p class="text-muted mx-auto" style="max-width: 600px;">Decades of cross-industry experience dedicated to solving your most complex business challenges.</p>
+                </div>
+                <div class="row g-4 justify-content-center">
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 text-center border-0 bg-transparent">
+                            <div class="mx-auto rounded-circle overflow-hidden mt-4 mb-3" style="width: 150px; height: 150px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                                <img src="images/team-1.png" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="Michael Chen" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 mb-1">Michael Chen</h3>
+                                <p class="text-success small fw-bold mb-3">CEO & Managing Partner</p>
+                                <p class="text-muted small">Former McKinsey partner with 20+ years of experience in global corporate strategy.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="col-md-6">
-                        <blockquote class="blockquote">
-                            <p>"Highly recommend."</p>
-                            <footer class="blockquote-footer text-light">Client 2</footer>
-                        </blockquote>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 text-center border-0 bg-transparent">
+                            <div class="mx-auto rounded-circle overflow-hidden mt-4 mb-3" style="width: 150px; height: 150px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                                <img src="images/team-2.png" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="Sarah Jenkins" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 mb-1">Sarah Jenkins</h3>
+                                <p class="text-success small fw-bold mb-3">Head of Digital</p>
+                                <p class="text-muted small">Tech visionary specializing in enterprise-scale digital transformation and cloud architecture.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 col-sm-6">
+                        <div class="card h-100 text-center border-0 bg-transparent">
+                            <div class="mx-auto rounded-circle overflow-hidden mt-4 mb-3" style="width: 150px; height: 150px; box-shadow: 0 10px 20px rgba(0,0,0,0.1);">
+                                <img src="images/team-3.png" class="img-fluid w-100 h-100" style="object-fit: cover;" alt="David Albers" loading="lazy" decoding="async">
+                            </div>
+                            <div class="card-body">
+                                <h3 class="card-title h5 mb-1">David Albers</h3>
+                                <p class="text-success small fw-bold mb-3">Chief Financial Advisor</p>
+                                <p class="text-muted small">Expert in M&A, private equity, and optimizing financial operations for Fortune 500s.</p>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
-        <section id="about" class="py-5 bg-light">
-            <div class="container">
-                <h2 class="text-center mb-4">About Section</h2>
-                <p>This is the about section.</p>
+
+        <section id="testimonials" class="py-5">
+            <div class="container py-4">
+                <div class="row justify-content-center text-center mb-5">
+                    <div class="col-lg-8">
+                        <h2 class="display-6 mb-4">Trusted by Industry Leaders</h2>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card bg-white bg-opacity-10 text-white h-100 p-4 border-0" style="backdrop-filter: blur(10px);">
+                            <blockquote class="blockquote mb-0">
+                                <p class="fs-5 fw-light mb-4">"Nexus completely overhauled our operational model. Their strategic insights helped us increase our market share by 15% in just two quarters."</p>
+                                <footer class="blockquote-footer text-white opacity-75 mt-0">
+                                    <strong class="text-white d-block">Elena Rodriguez</strong>
+                                    COO, Vertex Dynamics
+                                </footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card bg-white bg-opacity-10 text-white h-100 p-4 border-0" style="backdrop-filter: blur(10px);">
+                            <blockquote class="blockquote mb-0">
+                                <p class="fs-5 fw-light mb-4">"The digital transformation roadmap they provided was impeccable. Our transition to the cloud was seamless, saving us millions in IT overhead."</p>
+                                <footer class="blockquote-footer text-white opacity-75 mt-0">
+                                    <strong class="text-white d-block">James Wu</strong>
+                                    CTO, Horizon Financial
+                                </footer>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
-        <section id="contact" class="py-5">
-            <div class="container">
-                <h2 class="text-center mb-4">Contact Us</h2>
-                <p>Get in touch with our team. Contact us for inquiries, support, or to discuss your business needs. We're here to help you succeed.</p>
-            <form id="contact-form" class="row g-3" novalidate>
-                    <div class="col-md-6">
-                        <label for="contact-name" class="form-label">Name:</label>
-                        <input type="text" class="form-control" id="contact-name" name="name" required aria-describedby="contact-name-help">
-                        <div id="contact-name-help" class="form-text text-danger d-none">Please enter your name.</div>
+
+        <section id="newsletter" class="py-5 border-bottom border-dark border-opacity-25">
+            <div class="container py-4 text-center">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="display-6 mb-3">Stay Ahead of the Curve</h2>
+                        <p class="mb-4 opacity-75">Subscribe to our monthly newsletter for the latest business insights, case studies, and industry trends.</p>
+                        <form id="newsletter-form" class="row g-2 justify-content-center max-w-md mx-auto" style="max-width: 500px;">
+                            <div class="col-sm-8">
+                                <label for="email" class="visually-hidden">Email Address:</label>
+                                <input type="email" class="form-control form-control-lg bg-dark text-white border-secondary" id="email" name="email" placeholder="Enter your email" required aria-describedby="email-help" autocomplete="email">
+                                <div id="email-help" class="form-text text-danger d-none text-start mt-2">Please enter a valid email address.</div>
+                            </div>
+                            <div class="col-sm-4">
+                                <button type="submit" class="btn btn-success btn-lg w-100">Subscribe</button>
+                            </div>
+                        </form>
                     </div>
-                    <div class="col-md-6">
-                        <label for="contact-email" class="form-label">Email:</label>
-                        <input type="email" class="form-control" id="contact-email" name="email" required aria-describedby="contact-email-help" autocomplete="off">
-                        <div id="contact-email-help" class="form-text text-danger d-none">Please enter a valid email address.</div>
-                    </div>
-                    <div class="col-12">
-                        <label for="contact-message" class="form-label">Message:</label>
-                        <textarea class="form-control" id="contact-message" name="message" rows="5" required aria-describedby="contact-message-help"></textarea>
-                        <div id="contact-message-help" class="form-text text-danger d-none">Please enter a message.</div>
-                    </div>
-                    <div class="col-12">
-                        <button type="submit" class="btn btn-primary">Send</button>
-                    </div>
-                </form>
-            </div>
-        </section>
-        <section id="newsletter" class="py-5 bg-dark text-light">
-            <div class="container">
-                <h2 class="text-center mb-4">Subscribe to Our Newsletter</h2>
-                <form id="newsletter-form" class="row g-3 justify-content-center">
-                    <div class="col-md-6">
-                        <label for="email" class="form-label text-light">Email Address:</label>
-                        <input type="email" class="form-control" id="email" name="email" required aria-describedby="email-help" autocomplete="off">
-                        <div id="email-help" class="form-text text-danger d-none">Please enter a valid email address.</div>
-                    </div>
-                    <div class="col-12 text-center">
-                        <button type="submit" class="btn btn-primary">Subscribe</button>
-                    </div>
-                </form>
+                </div>
             </div>
         </section>
     </main>
-    <footer class="bg-dark text-light py-4">
+
+    <footer class="py-5">
         <div class="container">
-            <div class="row">
-                <div class="col-md-6">
-                    <p>&copy; 2023 My Website. All rights reserved.</p>
+            <div class="row gy-4">
+                <div class="col-lg-4 col-md-6">
+                    <h4 class="text-white mb-3 h5">Nexus Consulting Group</h4>
+                    <p class="small mb-0 pe-md-4">Strategic solutions, financial advisory, and digital transformation for modern businesses seeking competitive advantage.</p>
                 </div>
-                <div class="col-md-6 text-end">
-                    <a href="javascript:void(0)" role="link" aria-disabled="true" class="text-light me-3" aria-label="Facebook">Facebook</a>
-                    <a href="javascript:void(0)" role="link" aria-disabled="true" class="text-light me-3" aria-label="Twitter">Twitter</a>
-                    <a href="javascript:void(0)" role="link" aria-disabled="true" class="text-light" aria-label="LinkedIn">LinkedIn</a>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h5 class="text-white mb-3 h6">Company</h5>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="pages/about.html" class="text-decoration-none text-reset">About Us</a></li>
+                        <li class="mb-2"><a href="#services" class="text-decoration-none text-reset">Services</a></li>
+                        <li class="mb-2"><a href="pages/blog.html" class="text-decoration-none text-reset">Insights</a></li>
+                        <li class="mb-2"><a href="pages/contact.html" class="text-decoration-none text-reset">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-2 col-md-6 col-6">
+                    <h5 class="text-white mb-3 h6">Legal</h5>
+                    <ul class="list-unstyled small">
+                        <li class="mb-2"><a href="pages/terms.html" class="text-decoration-none text-reset">Terms of Service</a></li>
+                        <li class="mb-2"><a href="pages/privacy.html" class="text-decoration-none text-reset">Privacy Policy</a></li>
+                        <li class="mb-2"><a href="pages/faq.html" class="text-decoration-none text-reset">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 text-lg-end">
+                    <h5 class="text-white mb-3 h6">Connect With Us</h5>
+                    <div class="d-flex justify-content-lg-end gap-3 mb-3">
+                        <a href="javascript:void(0)" class="text-reset" aria-label="LinkedIn">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 1 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+                        </a>
+                        <a href="javascript:void(0)" class="text-reset" aria-label="Twitter">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"/></svg>
+                        </a>
+                    </div>
+                    <p class="small mb-0">&copy; 2026 Nexus Consulting Group.<br>All rights reserved.</p>
                 </div>
             </div>
         </div>
     </footer>
-    <div id="cookie-consent" class="toast-container position-fixed bottom-0 end-0 p-3">
-        <div class="toast show" role="alert" aria-live="assertive" aria-atomic="true">
-            <div class="toast-header">
+    <div id="cookie-consent" class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1055;">
+        <div class="toast show border-0 shadow-lg" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header bg-light text-dark">
                 <strong class="me-auto">Cookie Notice</strong>
                 <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
             </div>
-            <div class="toast-body">
-                We use cookies to improve your experience. By using our site, you agree to our <a href="pages/privacy.html">Privacy Policy</a>.
+            <div class="toast-body bg-white text-dark">
+                We use cookies to improve your experience. By using our site, you agree to our <a href="pages/privacy.html" class="text-primary text-decoration-none fw-bold">Privacy Policy</a>.
             </div>
         </div>
     </div>
-    <button id="back-to-top" aria-label="Back to top" type="button">↑</button>
-    <div id="live-region" aria-live="polite"></div>
+    <button id="back-to-top" class="btn btn-primary rounded-circle shadow" aria-label="Back to top" type="button" style="position: fixed; bottom: 30px; right: 30px; width: 50px; height: 50px; z-index: 1050; display: none; align-items: center; justify-content: center; font-size: 20px;">&uarr;</button>
+    <div id="live-region" aria-live="polite" class="visually-hidden"></div>
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
     <script src="js/script.js"></script>
 </body>
